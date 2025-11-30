@@ -1,0 +1,9 @@
+{
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "monospaceFontFamily": "",
+  "baseFontSize": 16,
+  "baseFontSizeAction": true,
+  "translucency": true,
+  "nativeMenus": true
+}

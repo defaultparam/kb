@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "521192b81ecbb997",
+    "type": "split",
+    "children": [
+      {
+        "id": "e88eff1e5a94e422",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ac0731e78c02e17b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/01 Fundamentals/01 Types and Variables/01 Data Types/02 Reference Types/02 Strings.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02 Strings"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9384dfaa898ca8d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "63f10ce64a11f2db",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a089727ff4371724",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "add2fd38f2245bbd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e18c9c56fbc0e47c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 307.5
+  },
+  "right": {
+    "id": "6ba21d4680962728",
+    "type": "split",
+    "children": [
+      {
+        "id": "dc05bb627eb3428d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35465409947c9b51",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "1fe13b44b6f4d25d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "715828c74186f287",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          },
+          {
+            "id": "143a59b1fb58c5d7",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Welcome.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          },
+          {
+            "id": "56455fd895ea0905",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9e01c87753bf0c5a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Java/01 Fundamentals/01 Data Types/02 Reference Types/01 Arrays.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 01 Arrays"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "graph:Open graph view": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "canvas:Create new canvas": false,
+      "workspaces:Manage workspace layouts": false
+    }
+  },
+  "active": "ac0731e78c02e17b",
+  "lastOpenFiles": [
+    "Java/01 Fundamentals/01 Types and Variables/01 Data Types/01 Primitives.md",
+    "Java/00 Introduction.md",
+    "Java/01 Fundamentals/01 Types and Variables/02 Variables.md",
+    "Java/01 Fundamentals/02 Operators/+ Operator page.md",
+    "Java/01 Fundamentals/01 Types and Variables",
+    "Java/01 Fundamentals/01 Types and Variables/01 Data Types/02 Reference Types/00 Reference Types.md",
+    "Java/01 Fundamentals/01 Types and Variables/01 Data Types/02 Reference Types/01 Arrays.md",
+    "Java/01 Fundamentals/01 Types and Variables/01 Data Types/02 Reference Types/02 Strings.md",
+    "Java/01 Fundamentals/01 Types and Variables/01 Data Types/02 Reference Types/03 Wrapper Classes.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/01 Byte.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/05 Float.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/04 Long.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/03 Integer.md",
+    "Java/Advanced/StringBuilder.md",
+    "Java/Advanced",
+    "String.md",
+    "Java/01 Fundamentals/06 OOPs",
+    "Java/01 Fundamentals/05 Functions",
+    "Java/01 Fundamentals/04 Iterative Structures",
+    "Java/01 Fundamentals/03 Conditionals",
+    "Java/01 Fundamentals/02 Operators",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/08 Character.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/07 Boolean.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/06 Double.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes/02 Short.md",
+    "Java/01 Fundamentals/Data Types/Untitled.md",
+    "Java/01 Fundamentals/01 Data Types/02 Reference Types/03 Wrapper Classes",
+    "Java/01 Fundamentals/01 Types and Variables/01 Data Types/02 Reference Types",
+    "Java/01 Fundamentals",
+    "_vault/Abstract.md",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "2025-11-30.md",
+    "Welcome.md",
+    "create a link.md",
+    "2025-10-08.md"
+  ]
+}
